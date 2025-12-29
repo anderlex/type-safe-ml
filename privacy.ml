@@ -12,9 +12,3 @@ let release : high_priv private_data -> float array =
 
 (* Ошибка: нельзя публиковать данные с низким шумом (low_priv) *)
 (* let fail_release : low_priv private_data -> float array = release *)
-
-(**
-  Реальный пример: Apple Differential Privacy. 
-  Система собирает статистику (например, эмодзи), добавляя шум локально на устройстве. 
-  Наш тип гарантирует, что функция отправки на сервер примет только данные после 'add_noise'.
-*)
